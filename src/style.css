@@ -1,0 +1,31 @@
+/* RESET TOTAL - Para ocupar a tela toda */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* Removemos o fundo preto daqui para controlar por secção */
+  background-color: #050505; 
+  color: #fff;
+}
+
+/* O segredo para remover as barras pretas laterais */
+#app {
+  max-width: 100% !important; /* Força largura total */
+  margin: 0 !important;       /* Remove margens automáticas */
+  padding: 0 !important;      /* Remove preenchimento */
+  width: 100vw;               /* Ocupa a largura da janela */
+  overflow-x: hidden;         /* Evita scroll lateral indesejado */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
